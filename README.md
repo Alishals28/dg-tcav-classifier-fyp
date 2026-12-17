@@ -23,7 +23,7 @@ pip install -e . --no-deps
 ```
 
 ## Data contract
-
+#### **Google Drive link:** https://drive.google.com/drive/folders/1V0jzFXtPebGhz_DuFVlseBv9EQht6x_6?usp=share_link
 | Input | Requirement |
 |---|---|
 | Classifier manifest | Tracked at `data/preprocessed_128_classifier_inputs/classifier_manifest.csv` |
